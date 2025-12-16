@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+.env.local
+
+# Git
+.git/
+.gitignore
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# Node stuff (just in case)
+node_modules/
+
+# Keep the certificate database
+!certs.db
